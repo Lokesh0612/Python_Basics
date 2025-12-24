@@ -1,0 +1,166 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="1dd40406-6e36-48c2-b5a9-cd31a09be8b5" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/Corepython/employee.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Corepython/p1.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Corepython/p2.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/OOps/Abstraction/Abstaction.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/OOps/Abstraction/q1.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/OOps/Abstraction/q7.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/OOps/Inheritance/inheritance.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/OOps/Q1.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/OOps/Q10.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/OOps/Q11.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/OOps/Q12.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/OOps/Q2.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/OOps/Q3.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/OOps/Q4.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/OOps/Q5.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/OOps/Q6.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/OOps/Q7.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/OOps/Q8.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/OOps/Q9.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/OOps/inneritance polu encap.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/OOps/method chaining.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/OOps/poly inher encap.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/OOps/polymorphism/q1.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/OOps/polymorphism/q7.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Patterns/p1.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Patterns/pyramid.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Patterns/rectangle.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Patterns/rombhus.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Patterns/wt 2Q.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Patterns/wt 3Q.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Patterns/wt 4Q.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Recursion/1-10&amp;10-1.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Recursion/even_odd.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Recursion/list.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/week4/alt fibonacci seriesi n range.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/week4/altprimenumber.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/week4/nearestprime.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/week4/palindrome in range.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/week4/primtfactorial.py" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Python Script" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/.." />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 2
+}</component>
+  <component name="ProjectId" id="34VAFsdl9BIwMNSNClDZWxOui9t" />
+  <component name="ProjectLevelVcsManager">
+    <ConfirmationsSetting value="2" id="Add" />
+  </component>
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "Python.1-10&10-1.executor": "Run",
+    "Python.Abstaction.executor": "Run",
+    "Python.Inherritance.executor": "Run",
+    "Python.Q1.executor": "Run",
+    "Python.Q2.executor": "Run",
+    "Python.Q3.executor": "Run",
+    "Python.Q4.executor": "Run",
+    "Python.Q5.executor": "Run",
+    "Python.Q6.executor": "Run",
+    "Python.alt fibinacci.executor": "Run",
+    "Python.altereven.executor": "Run",
+    "Python.altprimenumber.executor": "Run",
+    "Python.day1.executor": "Run",
+    "Python.day2.executor": "Run",
+    "Python.employee.executor": "Run",
+    "Python.inheritance.executor": "Run",
+    "Python.inneritance polu encap.executor": "Run",
+    "Python.listevenoddcalling1method.executor": "Run",
+    "Python.nearestprime.executor": "Run",
+    "Python.p1.executor": "Run",
+    "Python.p2.executor": "Run",
+    "Python.palindrome in range.executor": "Run",
+    "Python.poly inher encap.executor": "Run",
+    "Python.prime.executor": "Run",
+    "Python.primtfactorial.executor": "Run",
+    "Python.q2.executor": "Run",
+    "Python.q7.executor": "Run",
+    "Python.rectangle.executor": "Run",
+    "Python.rombhus.executor": "Run",
+    "Python.wt 2Q.executor": "Run",
+    "Python.wt 3Q.executor": "Run",
+    "Python.wt 4Q.executor": "Run",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "git-widget-placeholder": "master",
+    "last_opened_file_path": "C:/Users/lokes/OneDrive/Desktop/Python Basics",
+    "settings.editor.selected.configurable": "editor.preferences.inline.completion",
+    "vue.rearranger.settings.migration": "true"
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Users\lokes\OneDrive\Desktop\Python Basics\week4" />
+      <recent name="C:\Users\lokes\OneDrive\Desktop\Python Basics\OOps\Inheritance" />
+      <recent name="C:\Users\lokes\OneDrive\Desktop\Python Basics\OOps\Abstraction" />
+    </key>
+  </component>
+  <component name="RunAnythingCache">
+    <option name="myCommands">
+      <command value="0" />
+    </option>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-python-sdk-ce6832f46686-7b97d883f26b-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-252.25557.178" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="1dd40406-6e36-48c2-b5a9-cd31a09be8b5" name="Changes" comment="" />
+      <created>1761288266265</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1761288266265</updated>
+      <workItem from="1761288267768" duration="13000" />
+      <workItem from="1761290939576" duration="9000" />
+    </task>
+    <servers />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State>
+              <option name="CUSTOM_BOOLEAN_PROPERTIES">
+                <map>
+                  <entry key="Show.Git.Branches" value="false" />
+                </map>
+              </option>
+            </State>
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+</project>
